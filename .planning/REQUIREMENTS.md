@@ -7,7 +7,7 @@
 
 ### Authentication
 
-- [ ] **AUTH-01**: User can provide Substack session cookie (connect.sid) for paid content access
+- [ ] **AUTH-01**: User can provide Substack session cookie (`connect.sid` or `substack.sid`) for paid content access
 - [ ] **AUTH-02**: Tool validates session cookie before syncing and warns if expired or invalid
 
 ### Content Sync
